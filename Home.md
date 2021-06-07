@@ -1,3 +1,4 @@
 Hello!
 
-See the table of contents to the right for the documentation.
+This is the beginning of the documentation.
+See the table of contents on the right to get started.
