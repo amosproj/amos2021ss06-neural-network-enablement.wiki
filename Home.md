@@ -1,6 +1,3 @@
-<p align="center">
-<a href="https://github.com/amosproj/amos-ss2021-neural-network-enablement">
-    <img src="Deliverables/2021-04-21%20Logo.PNG" alt="Logo" width="412" height="139">
-  </a>
-</p>
+Hello!
 
+See the table of contents to the right for the documentation.
