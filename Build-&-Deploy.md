@@ -1,6 +1,6 @@
 ### Requirements
 
-The software runs on an Atlas 200DK board, which has `Python 3.7.5` and the `pyACL` library installed.
+The software runs on an Atlas 200DK board, which has `Python 3.7.5`, `ffmpeg` and the `pyACL` library installed.
 
 To verify, that `pyACL` is available, one can run the script `scripts/check_acl_libary.sh`.
 
