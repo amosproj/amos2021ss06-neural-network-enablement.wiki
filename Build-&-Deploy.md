@@ -3,7 +3,7 @@
 The software runs on an Atlas 200DK board, which has `Python 3.7.5`, `ffmpeg` and the `pyACL` library installed.
 
 ### Python 3.7.5
-The python version is checked in the setup step (below).
+The python version is checked in the `setup.sh` script. (See setup step below).
 This scripts tests the versions of the default python3-interpreter and (if available) the interpreter at 
 
 `/usr/local/python3.7.5/bin/python3.7`.
