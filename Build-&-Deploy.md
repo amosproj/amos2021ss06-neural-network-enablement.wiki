@@ -14,13 +14,33 @@ This scripts tests the versions of the default python3-interpreter and (if avail
 ### ffmpeg (4.1.3)
 We follow the guide from the _da-vinci-a-scaleable-architecture-for-neural-network-computing-v6.pdf_, page 119.
 
-We also need ffmpeg to support mp3, thus the installation process is different at one point: 
+Since we also need ffmpeg to support some codecs, the installation process is somewhat different:
 
-1) Install codecs: `sudo apt install libvpx-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev`
+1) Install codecs
 
-2) When running `configure`, additional flags are needed to enable the installed video- and audio-codecs: <br />
-`./configure --enable-shared --enable-pic --enable-static --disable-yasm --enable-libmp3lame --enable-libopus --enable-libvpx --enable-libvorbis --enable-libtheora --enable-libx264 --enable-gpl --prefix=/home/HwHiAiUser/ascend_ddk/arm
-`
+    `sudo apt install libvpx-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev`
+
+2) Build x264 codec from source
+
+   `git clone git://git.videolan.org/x264 && cd x264` (ae03d92b)
+
+   `./configure --enable-shared --enable-pic --enable-static --prefix=/home/HwHiAiUser/ascend_ddk/arm/`
+
+   `make -j8`
+   `make install`
+
+
+3) Build ffmpeg from source 
+When running `configure`, additional flags are needed to enable the installed video- and audio-codecs: <br />
+    `cd ffmpeg-4.1.3`
+
+    `export CFLAGS="-I/home/HwHiAiUser/ascend_ddk/arm/include"`
+    `export LDFLAGS="-L/home/HwHiAiUser/ascend_ddk/arm/lib"`
+
+    `./configure --enable-shared --enable-pic --enable-static --disable-yasm --enable-libmp3lame --enable-libopus --enable-libvpx --enable-libvorbis --enable-libtheora --enable-libx264 --enable-gpl --prefix=/home/HwHiAiUser/ascend_ddk/arm`
+
+    `make -j8`
+    `make install`
 
 
 ### pyACL
