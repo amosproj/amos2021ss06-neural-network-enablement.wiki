@@ -19,7 +19,8 @@ We also need ffmpeg to support mp3, thus the installation process is different a
 1) Install codecs: `sudo apt install libvpx-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev`
 
 2) When running `configure`, additional flags are needed to enable the installed video- and audio-codecs: <br />
-`./configure --enable-shared --enable-pic --enable-static --disable-yasm --enable-libmp3lame --enable-libopus --enable-libvpx --enable-libvorbis --enable-libtheora --prefix=/home/HwHiAiUser/ascend_ddk/arm`
+`./configure --enable-shared --enable-pic --enable-static --disable-yasm --enable-libmp3lame --enable-libopus --enable-libvpx --enable-libvorbis --enable-libtheora --enable-libx264 --enable-gpl --prefix=/home/HwHiAiUser/ascend_ddk/arm
+`
 
 
 ### pyACL
