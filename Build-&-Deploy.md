@@ -16,7 +16,7 @@ We follow the guide from the _da-vinci-a-scaleable-architecture-for-neural-netwo
 
 We also need ffmpeg to support mp3, thus the installation process is different at one point: 
 
-1) Install package: `sudo apt-get install libmp3lame-dev`
+1) Install package: `sudo apt install libvpx-dev libmp3lame-dev libopus-dev libtheora-dev libvorbis-dev`
 
 2) When running `configure`, an additional flag is needed to enable mp3 support: <br />
 `./configure --enable-shared --enable-pic --enable-static --disable-yasm --enable-libmp3lame --prefix=/home/HwHiAiUser/ascend_ddk/arm`
