@@ -31,7 +31,7 @@ OpenCV is automatically installed into the virtual environment, it doesn't have 
 <br />
 
 # Setup
-The script `scripts/setup.sh` sets up a the environment initially.
+The script `scripts/setup.sh` sets up a virtual environment for python initially.
 
 If the environment is set up already, it updates the dependencies. 
 
