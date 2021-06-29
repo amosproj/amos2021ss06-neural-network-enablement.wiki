@@ -13,7 +13,7 @@ That is the location, python is installed to when following the _da-vinci-a-scal
 ### Compiling FFMPEG
 We follow the guide from the _da-vinci-a-scaleable-architecture-for-neural-network-computing-v6.pdf_, page 119.
 
-We also need ffmpeg to support mp3, thus the installation process is different: 
+We also need ffmpeg to support mp3, thus the installation process is different at one point: 
 
 1) Install package: `sudo apt-get install libmp3lame-dev`
 
