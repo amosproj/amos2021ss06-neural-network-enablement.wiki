@@ -1,4 +1,4 @@
-## Requirements
+# Requirements
 
 The software runs on an Atlas 200DK board, which has `Python 3.7.5`, `ffmpeg` and the `pyACL` library installed.
 
@@ -30,18 +30,18 @@ OpenCV is automatically installed into the virtual environment, it doesn't have 
 
 <br />
 
-## Setup
+# Setup
 The script `scripts/setup.sh` sets up a the environment initially.
 
 If the environment is set up already, it updates the dependencies. 
 
-## Build
+# Build
 There is no explicit build step. It can be run directly after a successful setup.
 
-## Test
+# Test
 To execute the tests, run the script `scripts/test.sh`.
 
 <br />
 
-## Run
+# Run
 The script `script/run.sh` starts the webservice and prints the URL. One can open it in the browser and start using the software.
