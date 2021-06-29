@@ -24,6 +24,9 @@ We also need ffmpeg to support mp3, thus the installation process is different a
 ### pyACL
 To verify, that `pyACL` is available, one can run the script `scripts/check_acl_libary.sh`.
 
+### OpenCV
+OpenCV is automatically installed into the virtual environment, it doesn't have to be available system-wide.
+
 <br />
 
 ## Setup
