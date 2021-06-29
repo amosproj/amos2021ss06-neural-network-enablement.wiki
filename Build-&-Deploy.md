@@ -1,4 +1,4 @@
-# Requirements
+# Prerequisites
 
 The software runs on an Atlas 200DK board, which has `Python 3.7.5`, `ffmpeg` and the `pyACL` library installed.
 
