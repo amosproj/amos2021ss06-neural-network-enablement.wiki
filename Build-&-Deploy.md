@@ -11,7 +11,7 @@ This scripts tests the versions of the default python3-interpreter and (if avail
 
 (That is the location, python is installed to when following the _da-vinci-a-scaleable-architecture-for-neural-network-computing-v6.pdf_, page 103.)
 
-### ffmpeg
+### ffmpeg (4.1.3)
 We follow the guide from the _da-vinci-a-scaleable-architecture-for-neural-network-computing-v6.pdf_, page 119.
 
 We also need ffmpeg to support mp3, thus the installation process is different at one point: 
