@@ -4,11 +4,12 @@ The software runs on an Atlas 200DK board, which has `Python 3.7.5`, `ffmpeg` an
 
 ### Python 3.7.5
 The python version is checked in the `setup.sh` script. (See setup step below).
+
 This scripts tests the versions of the default python3-interpreter and (if available) the interpreter at 
 
-`/usr/local/python3.7.5/bin/python3.7`.
+`/usr/local/python3.7.5/bin/python3.7`
 
-That is the location, python is installed to when following the _da-vinci-a-scaleable-architecture-for-neural-network-computing-v6.pdf_, page 103. 
+(That is the location, python is installed to when following the _da-vinci-a-scaleable-architecture-for-neural-network-computing-v6.pdf_, page 103.)
 
 ### Compiling FFMPEG
 We follow the guide from the _da-vinci-a-scaleable-architecture-for-neural-network-computing-v6.pdf_, page 119.
