@@ -1,25 +1,43 @@
-### Requirements
+## Requirements
 
 The software runs on an Atlas 200DK board, which has `Python 3.7.5`, `ffmpeg` and the `pyACL` library installed.
 
-To verify, that `pyACL` is available, one can run the script `scripts/check_acl_libary.sh`.
+### Python 3.7.5
+The python version is checked in the setup step (below).
+This scripts tests the versions of the default python3-interpreter and (if available) the interpreter at 
 
-The python version is checked in the setup step (below). 
+`/usr/local/python3.7.5/bin/python3.7`.
+
+That is the location, python is installed to when following the _da-vinci-a-scaleable-architecture-for-neural-network-computing-v6.pdf_, page 103. 
+
+### Compiling FFMPEG
+We follow the guide from the _da-vinci-a-scaleable-architecture-for-neural-network-computing-v6.pdf_, page 119.
+
+We also need ffmpeg to support mp3, thus the installation process is different: 
+
+1) Install package: `sudo apt-get install libmp3lame-dev`
+
+2) When running `configure`, an additional flag is needed to enable mp3 support: <br />
+`./configure --enable-shared --enable-pic --enable-static --disable-yasm --enable-libmp3lame --prefix=/home/HwHiAiUser/ascend_ddk/arm`
+
+
+### pyACL
+To verify, that `pyACL` is available, one can run the script `scripts/check_acl_libary.sh`.
 
 <br />
 
-### Setup
+## Setup
 The script `scripts/setup.sh` sets up a the environment initially.
 
 If the environment is set up already, it updates the dependencies. 
 
-### Build
+## Build
 There is no explicit build step. It can be run directly after a successful setup.
 
-### Test
-To execute the tests, one can run the script `scripts/test.sh`.
+## Test
+To execute the tests, run the script `scripts/test.sh`.
 
 <br />
 
-### Run
+## Run
 The script `script/run.sh` starts the webservice and prints the URL. One can open it in the browser and start using the software.
