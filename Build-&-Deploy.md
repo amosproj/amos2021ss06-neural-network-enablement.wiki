@@ -27,6 +27,7 @@ Since we also need ffmpeg to support some codecs, the installation process is so
    `./configure --enable-shared --enable-pic --enable-static --prefix=/home/HwHiAiUser/ascend_ddk/arm/`
 
    `make -j8`
+
    `make install`
 
 
@@ -35,11 +36,13 @@ When running `configure`, additional flags are needed to enable the installed vi
     `cd ffmpeg-4.1.3`
 
     `export CFLAGS="-I/home/HwHiAiUser/ascend_ddk/arm/include"`
+
     `export LDFLAGS="-L/home/HwHiAiUser/ascend_ddk/arm/lib"`
 
     `./configure --enable-shared --enable-pic --enable-static --disable-yasm --enable-libmp3lame --enable-libopus --enable-libvpx --enable-libvorbis --enable-libtheora --enable-libx264 --enable-gpl --prefix=/home/HwHiAiUser/ascend_ddk/arm`
 
     `make -j8`
+
     `make install`
 
 
