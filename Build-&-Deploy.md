@@ -32,7 +32,8 @@ Since we also need ffmpeg to support some codecs, the installation process is so
 
 
 3) Build ffmpeg from source 
-When running `configure`, additional flags are needed to enable the installed video- and audio-codecs: <br />
+
+    When running `configure`, additional flags are needed to enable the installed video- and audio-codecs: <br />
     `cd ffmpeg-4.1.3`
 
     `export CFLAGS="-I/home/HwHiAiUser/ascend_ddk/arm/include"`
