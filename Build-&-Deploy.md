@@ -1,6 +1,6 @@
 # Prerequisites
 
-The software runs on an Atlas 200DK board, which has `Python 3.7.5`, `ffmpeg` and the `pyACL` library installed.
+The software runs on an Atlas 200DK board, which has `Python 3.7.5`, `ffmpeg` and the `pyACL` library installed. All of the following is done on the Atlas board.
 
 ### Python 3.7.5
 The python version is checked in the `setup.sh` script. (See setup step below).
