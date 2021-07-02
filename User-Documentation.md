@@ -1,3 +1,4 @@
+# Colorize your black-white image(s)
 1. When you have opened the web page, you can upload or just "drag and drop" the black-white image(s) you want to colorize.
 ![](https://github.com/amosproj/amos-ss2021-neural-network-enablement/blob/main/Deliverables/screenshot/web%20page.png?raw=true)
 2. After you have uploaded the images, there are two buttons on the right upper corner of each image. 
@@ -12,3 +13,5 @@ The left one is for the colorization function, and the right one is for you to d
 ![](https://github.com/amosproj/amos-ss2021-neural-network-enablement/blob/main/Deliverables/screenshot/result.png?raw=true)
 
 5. To continue colorizing more images, you need to click on the right upper corner to close the result window and repeat steps 2 to 4 for the rest of the images. You need to repeat step 1 before if you want to upload some more images.
+
+# Colorize your black-white video(s)
