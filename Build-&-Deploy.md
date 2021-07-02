@@ -22,7 +22,7 @@ Since we also need ffmpeg to support some codecs, the installation process is so
 
 2) Build x264 codec from source
 
-   `git clone git://git.videolan.org/x264 && cd x264` (ae03d92b)
+   `git clone  https://code.videolan.org/videolan/x264.git && cd x264` (ae03d92b)
 
    `./configure --enable-shared --enable-pic --enable-static --prefix=/home/HwHiAiUser/ascend_ddk/arm/`
 
